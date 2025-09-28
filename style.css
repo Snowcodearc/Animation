@@ -1,0 +1,194 @@
+*{
+    margin:0px;
+    padding:0px;
+    width: 100%;
+} 
+.skye{
+    width: 100%;
+    height: 200px;
+} 
+#road1{
+    position: absolute;
+    top: 390px;
+    height: 205.111px;
+    width: 100%;
+    z-index:1000;
+}
+
+#road2{
+    position: absolute;
+    height: 195.111px;
+    width: 100%;
+    top: 195px;
+    z-index:1000;
+}
+#grass{
+    height: 11.6944px;
+    position: relative;
+    z-index:10000;
+    bottom: 7px;
+    width: 100%;
+}
+#houses{
+    z-index: 1000; 
+    position: absolute;
+    bottom: 345px;
+    width: 100%;
+} 
+/* #taxi1{
+    position: absolute;
+    left: 800px;
+    width: 100%; */
+
+#taxi1{
+    top:150px;
+    position: absolute;
+    z-index: 10000;
+    animation:car 10s linear 1s infinite;
+    width: 10%;
+}
+ @keyframes car {
+        from{
+            transform:translate(950px,0px);
+        }
+        to{
+            transform: translate(-200px,0px);
+        }
+    }
+#girl{
+    position: absolute;
+    z-index: 10000;
+    width:7% ;
+    top: 120px;
+    animation: girl 10s linear 1s infinite;
+}
+@keyframes girl {
+     from{
+            transform:translate(0px,0px);
+        }
+        to{
+            transform: translate(950px,0px);
+        }
+}
+#helicopter{
+    width: 10%;
+    z-index: 1000;
+    position: absolute;
+    bottom: 420px;
+    animation: copter 10s linear 1s infinite;
+}
+
+@keyframes copter {
+        from{
+            transform:translate(950px,0px);
+        }
+        to{
+            transform: translate(-200px,0px);
+        }
+    }
+#streetlight1{
+    width: 7%;
+    z-index: 1000;
+    position: absolute;
+    bottom: 185px;
+    right: 1100px;
+}
+#motorbike{
+    width: 7%;
+    z-index: 1000;
+    position: absolute;
+    bottom: 250px;
+    right: 950px;
+    animation: bike 10s linear 1s infinite;
+}
+@keyframes bike {
+        from{
+            transform:translate(950px,0px);
+        }
+        to{
+            transform: translate(-200px,0px);
+        }
+    }
+
+#streetlight2{
+    width: 7%;
+    z-index: 1000;
+    position: absolute;
+    bottom: 185px;
+    right: 930px;
+}
+#streetlight3{
+    width: 7%;
+    z-index: 1000;
+    position: absolute;
+    bottom: 185px;
+    right: 300px;
+}
+#streetlight4{
+    width: 7%;
+    z-index: 1000;
+    position: absolute;
+    bottom: 185px;
+    right: 100px;
+}
+#direction1{
+    width: 10%;
+    z-index: 1000;
+    position: absolute;
+    top: 290px;
+    left: 950px;
+}
+#direction2{
+    width: 10%;
+    z-index: 1000;
+    position: absolute;
+    top: 290px;
+    left: 130px;
+}
+#plane{
+    width: 15%;
+    position: absolute;
+    top: 50px;
+    left: 130px;
+    animation: plane 10s linear 1s infinite;
+}
+@keyframes plane {
+        from{
+            transform:translate(950px,0px);
+        }
+        to{
+            transform: translate(-200px,0px);
+        }
+    }
+#lambo{
+    width: 15%;
+    z-index: 1000;
+    position: absolute;
+    top: 390px;
+    left: 130px;
+    animation: car-2 10s linear 1s infinite;
+}
+@keyframes car-2 {
+     from{
+            transform:translate(-300px,0px);
+        }
+        to{
+            transform: translate(950px,0px);
+        }
+}
+#truck{
+     width: 15%;
+    z-index: 1000;
+    position: absolute;
+    top: 390px;
+    left: 130px;
+    animation: truck 10s linear 1s infinite;
+}
+@keyframes truck {
+        from{
+            transform:translate(950px,0px);
+        }
+        to{
+            transform: translate(-300px,0px);
+        }
+    }
